@@ -1,37 +1,52 @@
-Business Trip Application – Wiki
-Projektinitialisierung
-In der letzten Woche haben wir unser Business Trip Application-Projekt erfolgreich initialisiert.
+**# Business Trip Application – Wiki**
 
-Projektstruktur aufgesetzt
 
-React-Frontend-Projekt läuft
+Planung und Vorbereitung
+Zu Beginn stand eine strukturierte Planungsphase im Mittelpunkt. In einem ersten Kick-off-Meeting wurden die Rahmenbedingungen des Projekts besprochen: Zielsetzung, Zielgruppe, technische Anforderungen und organisatorische Abläufe. Es wurde entschieden, dass die Anwendung als klassische Client-Server-Architektur umgesetzt wird, mit einem React-Frontend und einem Spring Boot-Backend. Dabei sollen moderne Softwareentwicklungspraktiken wie Continuous Integration, modulare Architektur, Mobile-First-Design und Versionskontrolle über GitHub angewendet werden.
 
-Spring-Boot-Backend-Projekt mit Maven läuft
+Im Anschluss an das Kick-off wurden die ersten Aufgaben verteilt:
 
-Git-Repository eingerichtet und erste Commits durchgeführt
+Einrichtung der GitHub-Struktur (Repository, Wiki, Issues, Branching-Strategie)
 
-Heute haben wir uns zusammengesetzt und Ideen gesammelt, welche konkreten Funktionen wir in der Anwendung umsetzen möchten. Dabei wurden insbesondere folgende Module identifiziert, die sowohl den Anforderungen der Zielgruppe als auch den Projektzielen entsprechen:
+Aufsetzen der lokalen Entwicklungsumgebungen (Node.js, Java JDK, Maven, IDEs)
+
+Erstellung eines initialen Zeitplans mit Meilensteinen und Sprintzielen
+
+Technologierecherche zur möglichen Integration externer Dienste (Kalender, Buchungssysteme etc.)
+
+Sammlung und Dokumentation erster Use Cases aus Sicht von Mitarbeitenden und Projektleitenden
+
+Daraufhin wurde mit der technischen Initialisierung begonnen. Die Projektstruktur wurde erfolgreich aufgesetzt:
+
+React-Frontend-Projekt erstellt und lokal lauffähig gemacht
+
+Spring Boot-Backend-Projekt mit Maven initialisiert
+
+Git-Repository eingerichtet, erste Commits durchgeführt, grundlegende Branch-Struktur angelegt
+
+Erste Ideensammlung – Funktionsübersicht
+Basierend auf den gesammelten Anforderungen und der Zielgruppendefinition haben wir in einer ersten Ideensammlung die folgenden möglichen Module und Funktionen für die Anwendung identifiziert:
 
 Dashboard für Projektmanager
-Eine übersichtliche Ansicht aller geplanten und vergangenen Business Trips. Es sollen Filtermöglichkeiten nach Reisedatum, Status (z. B. genehmigt, in Planung, abgeschlossen) und zuständigem Mitarbeitenden verfügbar sein.
+Eine übersichtliche Ansicht aller Business Trips mit Filtermöglichkeiten nach Status, Mitarbeitenden und Reisedatum.
 
 Mitarbeiter-Portal
-Ein personalisierter Bereich, in dem Mitarbeitende ihre eigenen Reisen einsehen, bearbeiten und neue Trips beantragen können. Hier sollen auch Statusinformationen (z. B. Genehmigung, Abrechnung) sichtbar sein.
+Ein personalisierter Bereich, in dem Nutzer:innen ihre eigenen Geschäftsreisen einsehen, bearbeiten und neue Reisen beantragen können.
 
 Spesenmanagement
-Eine einfache Möglichkeit zur Erfassung und Verwaltung von Spesen inklusive Belegupload. Ziel ist es, die spätere Abrechnung zu vereinfachen und die Nachvollziehbarkeit zu gewährleisten.
+Funktion zur Erfassung und Verwaltung von Spesen inklusive Belegupload. Ziel ist eine transparente, einfache und digitalisierte Abrechnung.
 
 Flugbuchungsintegration
-Optionale Anbindung an eine externe API, um Flüge direkt aus der Anwendung heraus zu suchen und zu buchen. Dies soll den Planungsaufwand weiter reduzieren.
+Möglichkeit, Flüge direkt in der App über eine externe API zu suchen und zu buchen, um die Planung effizienter zu gestalten.
 
 Kalenderintegration
-Die geplanten Geschäftsreisen sollen sich mit Kalenderdiensten wie Google Calendar oder Microsoft Outlook synchronisieren lassen, um Terminüberschneidungen zu vermeiden und eine bessere Übersicht zu bieten.
+Synchronisation mit bestehenden Kalenderdiensten wie Google Calendar oder Outlook, um Reisedaten automatisch zu übernehmen und Terminüberschneidungen zu vermeiden.
 
 Benachrichtigungssystem
-Erinnerungsfunktionen für wichtige Ereignisse wie anstehende Reisen, ausstehende Spesenberichte oder fehlende Genehmigungen. Die Benachrichtigungen sollen per E-Mail oder In-App erfolgen.
+Automatische Erinnerungen für anstehende Reisen, fehlende Genehmigungen oder ausstehende Spesenabrechnungen, optional per E-Mail oder In-App.
 
 Reporting-Tool
-Zur Unterstützung des Managements werden Berichte über Reisetätigkeiten, Spesen und sonstige Kennzahlen generiert. Ziel ist es, Transparenz zu schaffen und Analysen zu ermöglichen.
+Generierung von Reports zu Reisetätigkeiten und -kosten für das Management, inklusive Exportmöglichkeit (z. B. PDF, Excel).
 
 Mobile-First Design
-Da viele Nutzer:innen auch unterwegs auf die Anwendung zugreifen werden, wird das Frontend konsequent responsiv und mobiloptimiert gestaltet.
+Die Anwendung wird von Anfang an für die Nutzung auf mobilen Endgeräten optimiert, um eine flexible Nutzung unterwegs zu ermöglichen.
