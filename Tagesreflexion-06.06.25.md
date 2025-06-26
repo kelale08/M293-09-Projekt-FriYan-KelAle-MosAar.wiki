@@ -1,0 +1,5 @@
+# Tagereflexionen
+
+## 06.06.25
+
+Heute konnten wir endlich mit unserem Projekt starten. Zu Beginn haben wir uns als Team zusammengesetzt und gemeinsam überlegt, wie wir das bestehende Konzept sinnvoll erweitern können. Beim Brainstorming haben wir viele Ideen gesammelt, unter anderem zur Verbesserung der Benutzeroberfläche und zur Erweiterung der Funktionalität. Nach kurzer Diskussion haben wir uns darauf geeinigt, den Fokus auf die Integration von Flugerfassungen zu legen. Das bedeutet konkret, dass Benutzer künftig Flüge eintragen, filtern und gezielt durchsuchen können. Diese Funktionen sollen vor allem Unternehmen helfen, den Überblick über Geschäftsreisen zu behalten. Um unsere Ideen besser zu visualisieren, haben wir ein Mockup erstellt. Das half uns nicht nur, unsere Vorstellungen besser abzustimmen, sondern auch frühzeitig Designfragen zu klären. Besonders wichtig war uns dabei die Benutzerfreundlichkeit – wir wollten ein möglichst intuitives und zugleich professionelles Layout entwerfen. Insgesamt war der heutige Tag ein erfolgreicher Projektauftakt mit klarer Zielsetzung und einem guten Teamgefühl.
