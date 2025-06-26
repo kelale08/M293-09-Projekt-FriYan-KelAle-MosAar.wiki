@@ -286,7 +286,7 @@ Koordinations-Herausforderungen: Als Gruppenprojekt bestand das Risiko von Kommu
 
  
 
-Warum haben wir diese Architektur gewählt? 
+## Warum haben wir diese Architektur gewählt? 
 
  
 
