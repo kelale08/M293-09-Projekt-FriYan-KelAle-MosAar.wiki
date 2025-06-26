@@ -10,17 +10,17 @@ Business Trip Management System
 
 Projektbezeichnung: Business Trip Management System 
 
-Projektgruppe: [Gruppenname] 
+Projektgruppe: Fritsche Yannis, Alessandro Keller & Aaron Mostak  
 
 Anzahl Gruppenmitglieder: 4 Personen 
 
-Klasse/Kurs: [Klasse] 
+Klasse/Kurs: 5IA24B
 
-Betreuende Lehrperson: [Name] 
+Betreuende Lehrperson: Luigi Cavouti 
 
-Projektdauer: [Startdatum] - [Enddatum] 
+Projektdauer: 06.06.25 - 26.06.25 
 
-Abgabedatum: [Datum] 
+Abgabedatum: 26.06.25 
 
  
 
