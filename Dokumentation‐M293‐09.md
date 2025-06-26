@@ -194,43 +194,43 @@ Die Projektplanung folgte einem strukturierten Ansatz, der die Komplexität des 
 
  
 
-Phase 1: Projektinitialisierung (1 Woche) 
+### Phase 1: Projektinitialisierung (1 Woche) 
 
 In der ersten Phase haben wir die Entwicklungsumgebung aufgesetzt und die Grundstruktur erstellt. Dies umfasste die Installation und Konfiguration von Next.js, TypeScript und Tailwind CSS sowie die Erstellung der ersten Basis-Komponenten. 
 
  
 
-Phase 2: Grundfunktionen-Entwicklung (2 Wochen) 
+### Phase 2: Grundfunktionen-Entwicklung (2 Wochen) 
 
 Die zweite Phase konzentrierte sich auf die Implementierung der Kern-CRUD-Funktionalitäten. Wir haben die Formulare für das Erstellen und Bearbeiten von Reisen entwickelt sowie das grundlegende State Management System implementiert. 
 
  
 
-Phase 3: Wunschliste-System (1 Woche) 
+### Phase 3: Wunschliste-System (1 Woche) 
 
 In der dritten Phase haben wir die innovative Wunschliste-Funktionalität entwickelt. Dies war ein komplexer Bereich, da er die Interaktion zwischen verschiedenen Datenstrukturen erforderte. 
 
  
 
-Phase 4: Such- und Filterfunktionen (1 Woche) 
+### Phase 4: Such- und Filterfunktionen (1 Woche) 
 
 Die vierte Phase umfasste die Implementierung der erweiterten Such- und Filtermöglichkeiten, einschließlich Real-Time-Suche und kombinierter Filteroptionen. 
 
  
 
-Phase 5: Design-Implementation (1 Woche) 
+### Phase 5: Design-Implementation (1 Woche) 
 
 In der fünften Phase haben wir das anspruchsvolle Glassmorphism-Design implementiert und die Responsive-Optimierung durchgeführt. 
 
  
 
-Phase 6: Testing und Finalisierung (1 Woche) 
+### Phase 6: Testing und Finalisierung (1 Woche) 
 
 Die letzte Phase war der Qualitätssicherung, dem umfassenden Testing und der Dokumentationserstellung gewidmet. 
 
  
 
-Welche Ressourcen haben wir geplant? 
+## Welche Ressourcen haben wir geplant? 
 
  
 
@@ -254,7 +254,7 @@ Design und Koordination: Zuständig für die UI/UX-Konzeption, die Entwicklung d
 
  
 
-Welche Risiken haben wir identifiziert? 
+### Welche Risiken haben wir identifiziert? 
 
  
 
@@ -282,7 +282,7 @@ Koordinations-Herausforderungen: Als Gruppenprojekt bestand das Risiko von Kommu
 
  
 
-E - ENTSCHEIDEN 
+# E - ENTSCHEIDEN 
 
  
 
